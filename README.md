@@ -25,7 +25,7 @@ Users can:
 ## Links
 
 - Live site: https://theint-hub.github.io/tip-calculator-app/
-- Repository: https://github.com/theint-hub/tip-calculator-app.git
+- Repository: https://github.com/theint-hub/tip-calculator-app
 
 ## Built with
 
